@@ -25,3 +25,7 @@ Provider Use Cases
 ### Terraform module to deploy Spring Cloud Data Flow
 
 https://github.com/mevansam/spring-cloud-data-flow-terraform
+
+### Terraform module to deploy the HashiCorp Vault open service broker
+
+https://github.com/mevansam/vault-service-broker-terraform
