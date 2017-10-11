@@ -30,6 +30,7 @@
 * [cf_service_broker](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/service_broker.html.markdown)
 * [cf_service_access](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/service_access.html.markdown)
 * [cf_service_instance](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/service_instance.html.markdown)
+* [cf_service_key](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/service_key.html.markdown)
 * [cf_user_provided_service](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/user_provided_service.html.markdown)
 * [cf_buildpack](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/buildpack.html.markdown)
 * [cf_route](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/route.html.markdown)
