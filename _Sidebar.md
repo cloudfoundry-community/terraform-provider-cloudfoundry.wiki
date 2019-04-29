@@ -29,6 +29,7 @@
 * [cloudfoundry_org](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/org.html.markdown)
 * [cloudfoundry_org_quota](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/org_quota.html.markdown)
 * [cloudfoundry_route](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/route.html.markdown)
+* [cloudfoundry_route_service_binding](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/route_service_binding.html.markdown)
 * [cloudfoundry_space](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/space.html.markdown)
 * [cloudfoundry_service_broker](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/service_broker.html.markdown)
 * [cloudfoundry_service_instance](https://github.com/mevansam/terraform-provider-cloudfoundry/blob/master/website/docs/r/service_instance.html.markdown)
