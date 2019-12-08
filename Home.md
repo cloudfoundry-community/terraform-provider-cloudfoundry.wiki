@@ -17,7 +17,37 @@
 Using the provider
 ------------------
 
-Download the release binary and copy it to the `$HOME/.terraform.d/plugins/<os>_<arch>/` folder. For example `/home/youruser/.terraform.d/plugins/linux_amd64` for a Linux environment or `/Users/youruser/.terraform.d/plugins/darwin_amd64` for a MacOS environment (see https://www.terraform.io/docs/configuration/providers.html#third-party-plugins for more details).
+## Installations
+
+**Requirements:** You need, of course, terraform (**>=0.12**) which is available here: https://www.terraform.io/downloads.html
+
+### Automatic
+
+To install a specific version, set PROVIDER_CLOUDFOUNDRY_VERSION before executing the following command
+
+```bash
+$ export PROVIDER_CF_VERSION="v0.10.0"
+```
+
+#### via curl
+
+```bash
+$ bash -c "$(curl -fsSL https://raw.github.com/cloudfoundry-community/terraform-provider-cf/master/bin/install.sh)"
+```
+
+#### via wget
+
+```bash
+$ bash -c "$(wget https://raw.github.com/cloudfoundry-community/terraform-provider-cf/master/bin/install.sh -O -)"
+```
+
+### Manually
+
+1. Get the build for your system in releases: https://github.com/cloudfoundry-community/terraform-provider-cf/releases/latest
+2. Create a `plugins/<os>_<arch>/` directory inside terraform user folder for your: `mkdir -p ~/.terraform.d/plugins/linux_amd64` or `.terraform.d/plugins/darwin_amd64` for mac.
+3. Move the provider previously downloaded in this folder: `mv /path/to/download/directory/terraform-provider-cloudfoundry ~/.terraform.d/plugins/<os>_<arch>/`
+4. Ensure provider is executable: `chmod +x ~/.terraform.d/plugins/<os>_<arch>/terraform-provider-cloudfoundry`
+5. you can now performs any terraform action on cloudfoundry resources
 
 Provider Use Cases
 ------------------
