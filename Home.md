@@ -19,7 +19,7 @@ Using the provider
 
 ## Installations
 
-**Requirements:** You need, of course, terraform (**>=0.12**) which is available here: https://www.terraform.io/downloads.html
+**Requirements:** You need, of course, terraform (**>=0.11.14**) which is available here: https://www.terraform.io/downloads.html
 
 ### Automatic
 
