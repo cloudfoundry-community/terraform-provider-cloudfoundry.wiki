@@ -1,3 +1,10 @@
+---
+layout: "cloudfoundry"
+page_title: "Provider: Cloud Foundry"
+sidebar_current: "docs-cf-index"
+description: |-
+  The Cloud Foundry (cloudfoundry) provider is used to manage a Cloud Foundry environment. The provider needs to be configured with the proper credentials before it can be used.
+---
 
 # Cloud Foundry Provider
 
@@ -9,7 +16,7 @@ Use the navigation to the left to read about the available resources.
 
 ## Example Usage
 
-```
+```hcl
 # Set the variable values in *.tfvars file
 # or using -var="api_url=..." CLI option
 
