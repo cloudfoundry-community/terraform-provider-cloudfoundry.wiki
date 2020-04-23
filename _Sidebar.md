@@ -20,6 +20,7 @@
 * [cloudfoundry_space_quota](datasource_space_quota)
 * [cloudfoundry_stack](datasource_stack)
 * [cloudfoundry_user](datasource_user)
+* [cloudfoundry_user_provided_service](datasource_user_provided_service)
 
 ### Resources ###
 
