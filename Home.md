@@ -32,13 +32,13 @@ $ export PROVIDER_CF_VERSION="v0.10.0"
 #### via curl
 
 ```bash
-$ bash -c "$(curl -fsSL https://raw.github.com/cloudfoundry-community/terraform-provider-cf/master/bin/install.sh)"
+$ bash -c "$(curl -fsSL https://raw.github.com/cloudfoundry-community/terraform-provider-cloudfoundry/master/bin/install.sh)"
 ```
 
 #### via wget
 
 ```bash
-$ bash -c "$(wget https://raw.github.com/cloudfoundry-community/terraform-provider-cf/master/bin/install.sh -O -)"
+$ bash -c "$(wget https://raw.github.com/cloudfoundry-community/terraform-provider-cloudfoundry/master/bin/install.sh -O -)"
 ```
 
 ### Manually
